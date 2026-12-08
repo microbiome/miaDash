@@ -26,13 +26,13 @@
 #' @importFrom htmltools tags
 miaDash <- function() {
     
-    addResourcePath("www", system.file("man/figures", package = "miaDash"))
+    addResourcePath("assets", system.file("assets", package = "miaDash"))
     
     iSEE(landingPage = .landing_page, tabTitle = "miaDash", appTitle = tags$div(
         paste0("Microbiome Analysis Dashboard - v", packageVersion("miaDash")),
-        tags$img(src = "www/mia_logo.png", height = "40px", style = "margin-left: 10px"),
+        tags$img(src = "assets/mia_logo.png", height = "40px", style = "margin-left: 10px"),
         style = "cursor: pointer; font-weight: 500",
-        onclick = "window.location='https://miadash-microbiome.2.rahtiapp.fi/'"))
+        onclick = "window.location='https://usegalaxy.eu/?tool_id=interactive_tool_miadash'"))
 }
 
 #' @importFrom shinyjs enable

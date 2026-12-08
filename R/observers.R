@@ -507,7 +507,7 @@
 .print_welcome_message <- function(){
     .print_message(
         title = "Welcome to the Microbiome Analysis Dashboard! \U0001f9a0",
-        tags$img(src = "www/mia_logo.png", height = "180px",
+        tags$img(src = "assets/mia_logo.png", height = "180px",
             style = paste("display: block; margin-left: auto;",
             "margin-right: auto; margin-bottom: 10px;")),
         "miaDash is actively maintained by the",
@@ -520,9 +520,9 @@
         "If you are new to this app, you can learn how to use it with",
         tags$a(href = "https://microbiome.github.io/miaDash/articles/miaDash.html",
         "this short tutorial", target = "_blank", .noWS = "after"),
-        ". Technical support can be obtained on",
-        tags$a(href = "https://app.gitter.im/#/room/#microbiome_miaverse:gitter.im",
-        "our Gitter channel", target = "_blank", .noWS = "after"),
+        ". Technical support can be obtained at Bioconductor Zulip in the",
+        tags$a(href = "https://community-bioc.zulipchat.com/#narrow/channel/507584-miaverse",
+        "miaverse channel", target = "_blank", .noWS = "after"),
         HTML(".<br/><br/>"), "If you use this package, please cite it with ",
         "the following information:", HTML("<br/><br/>"),
         pre(paste(capture.output(citation("miaDash")), collapse = "\n"))

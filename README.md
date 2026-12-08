@@ -1,4 +1,4 @@
-# miaDash <img src="man/figures/mia_logo.png" align="right" width="120" />
+# miaDash: interactive dashboard for microbiome analysis <img src="https://raw.githubusercontent.com/microbiome/mia/devel/man/figures/mia_logo.png" align="right" width="120" />
 
 [![issues](https://img.shields.io/github/issues/microbiome/miaDash)](https://github.com/microbiome/miaDash/issues)
 [![pulls](https://img.shields.io/github/issues-pr/microbiome/miaDash)](https://github.com/microbiome/miaDash/pulls)
@@ -7,10 +7,10 @@
 [![codefactor](https://www.codefactor.io/repository/github/microbiome/miadash/badge)](https://www.codefactor.io/repository/github/microbiome/miadash)
 
 The goal of miaDash is to provide a user-friendly interface to import,
-manipulate, analyse and visualise TreeSummarizedExperiment objects. It is based
-on the [mia package](https://doi.org/10.18129/B9.bioc.mia) for microbiome
-analysis and the [iSEEtree Shiny app](https://doi.org/10.18129/B9.bioc.iSEEtree).
-For a brief introduction to the dashboard, read
+manipulate, analyse and visualise microbiome datasets. It is based on the
+[mia package](https://doi.org/10.18129/B9.bioc.mia) for microbiome analysis and
+the [iSEEtree Shiny app](https://doi.org/10.18129/B9.bioc.iSEEtree). For a brief
+introduction to the dashboard, read
 [this tutorial](https://microbiome.github.io/miaDash/articles/miaDash.html).
 
 ## Usage
