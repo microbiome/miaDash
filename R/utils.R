@@ -2,9 +2,6 @@
 #' 
 #' Helper functions to support the app functionality.
 #' 
-#' @param selection \code{Numeric vector}. A list of indices for the mia
-#'   datasets to return.
-#' 
 #' @param tse a
 #' \code{\link[TreeSummarizedExperiment:TreeSummarizedExperiment-constructor]{TreeSummarizedExperiment}}
 #' object.
